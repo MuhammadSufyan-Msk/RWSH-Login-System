@@ -7,7 +7,27 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header class="top-header">
+        <h1 class="main-heading">Welcome to MSK Techs</h1>
+    </header>
+
+    <main class="content">
+        <div class="login-container">
+            <h2>Enter Your Credentials to Login</h2>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter your password" required>
+
+            <button onclick="login()">Login</button>
+
+            <div id="loginMessage"></div>
+        </div>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
